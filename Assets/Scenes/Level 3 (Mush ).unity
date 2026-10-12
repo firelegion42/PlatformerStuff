@@ -11047,6 +11047,7 @@ MonoBehaviour:
   _bonusPoints: 1000
   _healthPoints: 20
   _results: {fileID: 1959758780}
+  _currentResult: {fileID: 1959758780}
 --- !u!61 &2132773878
 BoxCollider2D:
   m_ObjectHideFlags: 0
