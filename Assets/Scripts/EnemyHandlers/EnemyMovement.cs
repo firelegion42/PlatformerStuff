@@ -18,7 +18,16 @@ public class EnemyMovement : MoveHandler
             Vector2 movement = _currentDirection * Time.deltaTime;
             _enemyData.RB.MovePosition(_enemyData.RB.position + movement);
 
-            _enemyData.EnemySprite.flipX = _enemyData.Speed < 0;
+
+            if (_currentDirection.x > 0)
+            {
+                _enemyData.EnemySprite.flipX = true;
+            }
+            else if (_currentDirection.x < 0)
+            {
+                _enemyData.EnemySprite.flipX = false;
+            }
+
             _enemyData.EnemyAnimator.SetBool("isRunning", true);
         }
     }

@@ -7544,7 +7544,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4645052730601514767, guid: 91505858d2aa7b640b3300eb51d0971f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.35
+      value: -0.085
       objectReference: {fileID: 0}
     - target: {fileID: 4645052730601514767, guid: 91505858d2aa7b640b3300eb51d0971f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7880,7 +7880,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2964495487325170235, guid: fc232abf3aeecc7479b853d70dc7956b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.35
+      value: -0.085
       objectReference: {fileID: 0}
     - target: {fileID: 2964495487325170235, guid: fc232abf3aeecc7479b853d70dc7956b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -8063,24 +8063,12 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2207556831396329977, guid: 1faea0854f28ed04b96c3e110c3fc9e7, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 1340
-      objectReference: {fileID: 0}
-    - target: {fileID: 2207556831396329977, guid: 1faea0854f28ed04b96c3e110c3fc9e7, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 2980515011582583524, guid: 1faea0854f28ed04b96c3e110c3fc9e7, type: 3}
       propertyPath: m_Name
       value: Canvas
       objectReference: {fileID: 0}
     - target: {fileID: 4227161924107291119, guid: 1faea0854f28ed04b96c3e110c3fc9e7, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4735739933238215094, guid: 1faea0854f28ed04b96c3e110c3fc9e7, type: 3}
-      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9128360989358241893, guid: 1faea0854f28ed04b96c3e110c3fc9e7, type: 3}

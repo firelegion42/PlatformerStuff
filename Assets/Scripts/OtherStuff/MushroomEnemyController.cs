@@ -1,6 +1,3 @@
-using System.Runtime.CompilerServices;
-using Unity.Cinemachine;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class MushroomEnemyController : MonoBehaviour

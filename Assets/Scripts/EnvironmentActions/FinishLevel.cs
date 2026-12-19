@@ -12,7 +12,6 @@ public class FinishLevel : MonoBehaviour
     [SerializeField] private int _bonusPoints;
     [SerializeField] private int _healthPoints;
     [SerializeField] private Text _results;
-    [SerializeField] private Text _currentResult;
 
     private int _bonusNumber;
     private int _enemiesNumber;
@@ -21,17 +20,7 @@ public class FinishLevel : MonoBehaviour
     private int healthResult;
 
 
-    private void Start()
-    {
-        bonusResult = _bonusNumber * _bonusPoints;
-        enemiesResult = _enemyPoints * _enemiesNumber;
-        healthResult = _healthPoints * _healthPoints;
-        int _currentResult = bonusResult + enemiesResult + healthResult;
-    }
-    private void Update()
-    {
-        _currentResult.text = _currentResult.ToString();
-    }
+  
     private void OnTriggerEnter2D(Collider2D collision)
     {
         _uiControl.FinishLevel();
